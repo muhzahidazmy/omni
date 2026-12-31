@@ -1,251 +1,96 @@
 {
   "$schema": "https://opencode.ai/theme.json",
   "defs": {
-    "darkStep1": "#0a0a0a",
-    "darkStep2": "#141414",
-    "darkStep3": "#1e1e1e",
-    "darkStep4": "#282828",
-    "darkStep5": "#323232",
-    "darkStep6": "#3c3c3c",
-    "darkStep7": "#484848",
-    "darkStep8": "#606060",
-    "darkStep9": "#EC5B2B",
-    "darkStep10": "#EE7948",
-    "darkStep11": "#808080",
-    "darkStep12": "#eeeeee",
-    "darkSecondary": "#EE7948",
-    "darkAccent": "#FFF7F1",
-    "darkRed": "#e06c75",
-    "darkOrange": "#EC5B2B",
-    "darkBlue": "#6ba1e6",
-    "darkCyan": "#56b6c2",
-    "darkYellow": "#e5c07b",
-    "darkGreen": "#98c379",
-    "lightStep1": "#ffffff",
-    "lightStep2": "#FFF7F1",
-    "lightStep3": "#f5f0eb",
-    "lightStep4": "#ebebeb",
-    "lightStep5": "#e1e1e1",
-    "lightStep6": "#d4d4d4",
-    "lightStep7": "#b8b8b8",
-    "lightStep8": "#a0a0a0",
-    "lightStep9": "#EC5B2B",
-    "lightStep10": "#c94d24",
-    "lightStep11": "#8a8a8a",
-    "lightStep12": "#1a1a1a",
-    "lightSecondary": "#EE7948",
-    "lightAccent": "#c94d24",
-    "lightRed": "#d1383d",
-    "lightOrange": "#EC5B2B",
-    "lightBlue": "#0062d1",
-    "lightCyan": "#318795",
-    "lightYellow": "#b0851f",
-    "lightGreen": "#22863a"
+    "bg1": "#0c0c0e",
+    "bg2": "#17171b",
+    "bg3": "#1e1e24",
+    "bg4": "#26262c",
+    "bg5": "#2e2e36",
+    "bg6": "#3a3a44",
+    "text": "#ececf1",
+    "muted": "#8b8b96",
+    "faint": "#55555e",
+    "ember": "#ff6a2b",
+    "emberSoft": "#ff8f5a",
+    "violet": "#a78bfa",
+    "violetDeep": "#8b5cf6",
+    "teal": "#2dd4bf",
+    "amber": "#ffc247",
+    "red": "#f47174",
+    "cyan": "#67e8f9",
+    "green": "#86e29b",
+    "accentLight": "#fff4ec",
+    "lBg1": "#fbfbfc",
+    "lBg2": "#f4f4f6",
+    "lBg3": "#ececf0",
+    "lBg4": "#e4e4e9",
+    "lBg5": "#d8d8df",
+    "lText": "#17171b",
+    "lMuted": "#6b6b76",
+    "lFaint": "#9a9aa5",
+    "lEmber": "#d14a12",
+    "lEmberSoft": "#b23c0d",
+    "lViolet": "#7c3aed",
+    "lVioletDeep": "#6d28d9",
+    "lTeal": "#0f766e",
+    "lAmber": "#a16207",
+    "lRed": "#c22f4f",
+    "lCyan": "#0e7490",
+    "lGreen": "#15803d",
+    "lAccent": "#7c3aed"
   },
   "theme": {
-    "primary": {
-      "dark": "darkStep9",
-      "light": "lightStep9"
-    },
-    "secondary": {
-      "dark": "darkSecondary",
-      "light": "lightSecondary"
-    },
-    "accent": {
-      "dark": "darkAccent",
-      "light": "lightAccent"
-    },
-    "error": {
-      "dark": "darkRed",
-      "light": "lightRed"
-    },
-    "warning": {
-      "dark": "darkOrange",
-      "light": "lightOrange"
-    },
-    "success": {
-      "dark": "darkGreen",
-      "light": "lightGreen"
-    },
-    "info": {
-      "dark": "darkCyan",
-      "light": "lightCyan"
-    },
-    "text": {
-      "dark": "darkStep12",
-      "light": "lightStep12"
-    },
-    "textMuted": {
-      "dark": "darkStep11",
-      "light": "#737373"
-    },
-    "selectedListItemText": {
-      "dark": "#0a0a0a",
-      "light": "#ffffff"
-    },
-    "background": {
-      "dark": "darkStep1",
-      "light": "lightStep1"
-    },
-    "backgroundPanel": {
-      "dark": "darkStep2",
-      "light": "lightStep2"
-    },
-    "backgroundElement": {
-      "dark": "darkStep3",
-      "light": "lightStep3"
-    },
-    "border": {
-      "dark": "#EC5B2B",
-      "light": "#EC5B2B"
-    },
-    "borderActive": {
-      "dark": "#EE7948",
-      "light": "#c94d24"
-    },
-    "borderSubtle": {
-      "dark": "darkStep6",
-      "light": "lightStep6"
-    },
-    "diffAdded": {
-      "dark": "darkGreen",
-      "light": "lightGreen"
-    },
-    "diffRemoved": {
-      "dark": "#c53b53",
-      "light": "#c53b53"
-    },
-    "diffContext": {
-      "dark": "#828bb8",
-      "light": "#7086b5"
-    },
-    "diffHunkHeader": {
-      "dark": "#828bb8",
-      "light": "#7086b5"
-    },
-    "diffHighlightAdded": {
-      "dark": "darkGreen",
-      "light": "#1a7f37"
-    },
-    "diffHighlightRemoved": {
-      "dark": "#e26a75",
-      "light": "#f52a65"
-    },
-    "diffAddedBg": {
-      "dark": "#16291d",
-      "light": "#e6ffec"
-    },
-    "diffRemovedBg": {
-      "dark": "#37222c",
-      "light": "#f7d8db"
-    },
-    "diffContextBg": {
-      "dark": "darkStep2",
-      "light": "lightStep2"
-    },
-    "diffLineNumber": {
-      "dark": "diffContext",
-      "light": "#595755"
-    },
-    "diffAddedLineNumberBg": {
-      "dark": "#122019",
-      "light": "#d2f0d9"
-    },
-    "diffRemovedLineNumberBg": {
-      "dark": "#2d1f26",
-      "light": "#e7c8cb"
-    },
-    "markdownText": {
-      "dark": "darkStep12",
-      "light": "lightStep12"
-    },
-    "markdownHeading": {
-      "dark": "#EC5B2B",
-      "light": "#EC5B2B"
-    },
-    "markdownLink": {
-      "dark": "darkStep9",
-      "light": "lightStep9"
-    },
-    "markdownLinkText": {
-      "dark": "darkCyan",
-      "light": "lightCyan"
-    },
-    "markdownCode": {
-      "dark": "darkBlue",
-      "light": "lightBlue"
-    },
-    "markdownBlockQuote": {
-      "dark": "darkStep11",
-      "light": "lightStep11"
-    },
-    "markdownEmph": {
-      "dark": "darkYellow",
-      "light": "lightYellow"
-    },
-    "markdownStrong": {
-      "dark": "#EE7948",
-      "light": "#c94d24"
-    },
-    "markdownHorizontalRule": {
-      "dark": "darkStep11",
-      "light": "lightStep11"
-    },
-    "markdownListItem": {
-      "dark": "darkStep9",
-      "light": "lightStep9"
-    },
-    "markdownListEnumeration": {
-      "dark": "darkStep10",
-      "light": "lightStep10"
-    },
-    "markdownImage": {
-      "dark": "darkStep9",
-      "light": "lightStep9"
-    },
-    "markdownImageText": {
-      "dark": "darkCyan",
-      "light": "lightCyan"
-    },
-    "markdownCodeBlock": {
-      "dark": "darkStep12",
-      "light": "lightStep12"
-    },
-    "syntaxComment": {
-      "dark": "darkStep11",
-      "light": "lightStep11"
-    },
-    "syntaxKeyword": {
-      "dark": "#EC5B2B",
-      "light": "#EC5B2B"
-    },
-    "syntaxFunction": {
-      "dark": "#EE7948",
-      "light": "#c94d24"
-    },
-    "syntaxVariable": {
-      "dark": "darkRed",
-      "light": "lightRed"
-    },
-    "syntaxString": {
-      "dark": "darkBlue",
-      "light": "lightBlue"
-    },
-    "syntaxNumber": {
-      "dark": "darkYellow",
-      "light": "lightYellow"
-    },
-    "syntaxType": {
-      "dark": "darkYellow",
-      "light": "lightYellow"
-    },
-    "syntaxOperator": {
-      "dark": "darkCyan",
-      "light": "lightCyan"
-    },
-    "syntaxPunctuation": {
-      "dark": "darkStep12",
-      "light": "lightStep12"
-    }
+    "primary": { "dark": "ember", "light": "lEmber" },
+    "secondary": { "dark": "violet", "light": "lViolet" },
+    "accent": { "dark": "accentLight", "light": "lAccent" },
+    "error": { "dark": "red", "light": "lRed" },
+    "warning": { "dark": "amber", "light": "lAmber" },
+    "success": { "dark": "green", "light": "lGreen" },
+    "info": { "dark": "cyan", "light": "lCyan" },
+    "text": { "dark": "text", "light": "lText" },
+    "textMuted": { "dark": "muted", "light": "lMuted" },
+    "selectedListItemText": { "dark": "#0c0c0e", "light": "#ffffff" },
+    "background": { "dark": "bg1", "light": "lBg1" },
+    "backgroundPanel": { "dark": "bg2", "light": "lBg2" },
+    "backgroundElement": { "dark": "bg3", "light": "lBg3" },
+    "backgroundMenu": { "dark": "bg4", "light": "lBg4" },
+    "border": { "dark": "#34343c", "light": "#d4d4dc" },
+    "borderActive": { "dark": "ember", "light": "lEmber" },
+    "borderSubtle": { "dark": "bg4", "light": "lBg4" },
+    "diffAdded": { "dark": "green", "light": "lGreen" },
+    "diffRemoved": { "dark": "red", "light": "lRed" },
+    "diffContext": { "dark": "#7d87b8", "light": "#5b6494" },
+    "diffHunkHeader": { "dark": "#7d87b8", "light": "#5b6494" },
+    "diffHighlightAdded": { "dark": "green", "light": "#15803d" },
+    "diffHighlightRemoved": { "dark": "#f78fa0", "light": "#e11d48" },
+    "diffAddedBg": { "dark": "#12291c", "light": "#dcfce7" },
+    "diffRemovedBg": { "dark": "#2e1a1e", "light": "#fce7ec" },
+    "diffContextBg": { "dark": "bg2", "light": "lBg2" },
+    "diffLineNumber": { "dark": "diffContext", "light": "#6b7194" },
+    "diffAddedLineNumberBg": { "dark": "#0e2015", "light": "#c9f0d4" },
+    "diffRemovedLineNumberBg": { "dark": "#251417", "light": "#f6d3dc" },
+    "markdownText": { "dark": "text", "light": "lText" },
+    "markdownHeading": { "dark": "ember", "light": "lEmber" },
+    "markdownLink": { "dark": "violet", "light": "lViolet" },
+    "markdownLinkText": { "dark": "teal", "light": "lTeal" },
+    "markdownCode": { "dark": "teal", "light": "lTeal" },
+    "markdownBlockQuote": { "dark": "#77778a", "light": "#6b6b76" },
+    "markdownEmph": { "dark": "amber", "light": "lAmber" },
+    "markdownStrong": { "dark": "violet", "light": "lViolet" },
+    "markdownHorizontalRule": { "dark": "muted", "light": "lMuted" },
+    "markdownListItem": { "dark": "ember", "light": "lEmber" },
+    "markdownListEnumeration": { "dark": "ember", "light": "lEmber" },
+    "markdownImage": { "dark": "ember", "light": "lEmber" },
+    "markdownImageText": { "dark": "teal", "light": "lTeal" },
+    "markdownCodeBlock": { "dark": "text", "light": "lText" },
+    "syntaxComment": { "dark": "muted", "light": "lMuted" },
+    "syntaxKeyword": { "dark": "ember", "light": "lEmber" },
+    "syntaxFunction": { "dark": "violet", "light": "lViolet" },
+    "syntaxVariable": { "dark": "red", "light": "lRed" },
+    "syntaxString": { "dark": "teal", "light": "lTeal" },
+    "syntaxNumber": { "dark": "amber", "light": "lAmber" },
+    "syntaxType": { "dark": "amber", "light": "lAmber" },
+    "syntaxOperator": { "dark": "cyan", "light": "lCyan" },
+    "syntaxPunctuation": { "dark": "text", "light": "lText" }
   }
 }
