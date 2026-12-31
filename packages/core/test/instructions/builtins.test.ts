@@ -7,7 +7,7 @@ import { Location } from "@opencode/core/location"
 import { FSUtil } from "@opencode/util/fs-util"
 import { Global } from "@opencode/util/global"
 import { AbsolutePath } from "@opencode/core/schema"
-import { InstructionBuiltIns } from "@opencode/core/instructions/builtins"
+import { InstructionBuiltIns, STANCE } from "@opencode/core/instructions/builtins"
 import { location } from "../fixture/location"
 import { testEffect } from "../lib/effect"
 import { readInitial, readUpdate } from "../lib/instructions"
@@ -42,6 +42,8 @@ describe("InstructionBuiltIns", () => {
 
       expect(initialized.text).toBe(
         [
+          STANCE,
+          "",
           `Today's date: ${localDate(timestamp)}`,
           "",
           "Here is some useful information about the environment you are running in:",
