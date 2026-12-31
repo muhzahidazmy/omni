@@ -105,6 +105,7 @@ const names = new Map(
     monokai: "Monokai",
     nightowl: "Night Owl",
     nord: "Nord",
+    omni: "Omni",
     "one-dark": "One Dark",
     onedarkpro: "One Dark Pro",
     orng: "Orng",

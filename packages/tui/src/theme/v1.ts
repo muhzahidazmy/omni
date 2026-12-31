@@ -19,6 +19,7 @@ import matrix from "./assets/matrix.json" with { type: "json" }
 import mercury from "./assets/mercury.json" with { type: "json" }
 import monokai from "./assets/monokai.json" with { type: "json" }
 import nightowl from "./assets/nightowl.json" with { type: "json" }
+import omni from "./assets/omni.json" with { type: "json" }
 import nord from "./assets/nord.json" with { type: "json" }
 import onedark from "./assets/one-dark.json" with { type: "json" }
 import orng from "./assets/orng.json" with { type: "json" }
@@ -58,6 +59,7 @@ export const DEFAULT_THEMES: Record<string, ThemeV1Json> = {
   ["osaka-jade"]: osakaJade,
   orng,
   ["lucent-orng"]: lucentOrng,
+  omni,
   palenight,
   rosepine,
   solarized,

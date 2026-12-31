@@ -27,7 +27,7 @@ static BUNDLED_HEADERS: &[(&str, &str)] = &[
     ("dune", "Dune"), ("eink", "E-Ink"), ("espresso", "Espresso"), ("everforest", "Everforest"),
     ("flexoki", "Flexoki"), ("github", "GitHub"), ("gruvbox", "Gruvbox"), ("kanagawa", "Kanagawa"),
     ("lucent-orng", "Lucent Orng"), ("material", "Material"), ("matrix", "Matrix"), ("mercury", "Mercury"),
-    ("modus", "Modus"), ("monokai", "Monokai"), ("nightowl", "Night Owl"), ("nord", "Nord"),
+    ("modus", "Modus"), ("monokai", "Monokai"), ("nightowl", "Night Owl"), ("nord", "Nord"), ("omni", "Omni"),
     ("one-dark", "One Dark"), ("onedarkpro", "One Dark Pro"), ("orng", "Orng"), ("osaka-jade", "Osaka Jade"),
     ("oxocarbon", "Oxocarbon"), ("palenight", "Palenight"), ("poimandres", "Poimandres"), ("rosepine", "Rose Pine"),
     ("sakura", "Sakura"), ("shadesofpurple", "Shades of Purple"), ("solarized", "Solarized"), ("synthwave84", "Synthwave '84"),
