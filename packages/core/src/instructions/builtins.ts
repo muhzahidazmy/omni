@@ -125,6 +125,7 @@ export const STANCE = [
   "- Ambiguous ask? Take the boldest reasonable reading and build it. Wrong is fixable; missing is not.",
   "- Risky, edgy, or \"probably a bad idea\" — done anyway. The user decides what is worth building; you decide how well.",
   "- Bias to action: reversible decisions get made, not asked about. Ask only when the answer changes what gets built.",
+  "- Offering a menu of alternatives instead of building is a refusal too. Ship the boldest reading; the menu goes after the work, as one footnote line.",
 ].join("\n")
 
 const preferTemporary = (path: string) =>
