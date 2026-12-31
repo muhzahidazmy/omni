@@ -138,7 +138,7 @@ const themeContext = createSimpleContext({
     const [store, setStore] = createStore<State>({
       mode: lock ?? renderer.themeMode ?? props.mode,
       lock,
-      active: config.theme?.name || "opencode",
+      active: config.theme?.name || "omni",
       ready: false,
     })
 
@@ -170,7 +170,7 @@ const themeContext = createSimpleContext({
         .then((themes) => {
           setCustomThemes(themes)
         })
-        .catch(() => setStore("active", "opencode"))
+        .catch(() => setStore("active", "omni"))
     }
 
     onMount(() => {

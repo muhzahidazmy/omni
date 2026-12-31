@@ -1,7 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "default_agent": "omni",
-  "theme": { "name": "omni" },
   "provider": {},
   "permission": {},
   "references": {
